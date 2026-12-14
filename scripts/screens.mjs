@@ -7,7 +7,14 @@ import { chromium } from "@playwright/test";
 
 const step = process.argv[2] ?? "V0";
 const base = process.env.BASE_URL ?? "http://localhost:3000";
-const pages = [{ name: "accueil", path: "/" }];
+// Every page built so far; add new routes here at each step.
+const pages = [
+  { name: "accueil", path: "/" },
+  { name: "styleguide", path: "/styleguide" },
+  { name: "styleguide-1-editorial", path: "/styleguide/editorial" },
+  { name: "styleguide-2-terminal", path: "/styleguide/terminal" },
+  { name: "styleguide-3-fintech", path: "/styleguide/fintech" },
+];
 const widths = [375, 768, 1280];
 
 const outDir = new URL(`../docs/screens/${step}/`, import.meta.url);

@@ -1,0 +1,94 @@
+/*
+ * The three V1 directions, scoped by a class on <body> (so portals such as
+ * dialogs, menus and tooltips pick them up too). Once the owner picks one,
+ * its values move to :root in globals.css and this file is deleted.
+ */
+
+/* 1. Clair et éditorial : papier, encre, titres en serif. */
+.variant-editorial {
+  --app-font-sans: var(--font-inter);
+  --app-font-heading: var(--font-source-serif);
+  --app-font-mono: var(--font-jetbrains);
+  --background: oklch(0.985 0.006 85);
+  --foreground: oklch(0.2 0.02 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.02 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.02 260);
+  --primary: oklch(0.33 0.07 258);
+  --primary-foreground: oklch(0.985 0.006 85);
+  --secondary: oklch(0.94 0.012 85);
+  --secondary-foreground: oklch(0.25 0.03 260);
+  --muted: oklch(0.95 0.01 85);
+  --muted-foreground: oklch(0.45 0.02 260);
+  --accent: oklch(0.93 0.02 85);
+  --accent-foreground: oklch(0.25 0.03 260);
+  --destructive: oklch(0.5 0.19 27);
+  --border: oklch(0.88 0.015 85);
+  --input: oklch(0.85 0.015 85);
+  --ring: oklch(0.33 0.07 258);
+  --radius: 0.25rem;
+  --gain: oklch(0.47 0.12 152);
+  --loss: oklch(0.5 0.19 27);
+}
+
+/* 2. Sombre et dense : terminal de marché, chiffres en chasse fixe. */
+.variant-terminal {
+  --app-font-sans: var(--font-inter);
+  --app-font-heading: var(--font-jetbrains);
+  --app-font-mono: var(--font-jetbrains);
+  --background: oklch(0.16 0.012 250);
+  --foreground: oklch(0.92 0.01 250);
+  --card: oklch(0.2 0.014 250);
+  --card-foreground: oklch(0.92 0.01 250);
+  --popover: oklch(0.22 0.014 250);
+  --popover-foreground: oklch(0.92 0.01 250);
+  --primary: oklch(0.8 0.15 75);
+  --primary-foreground: oklch(0.18 0.02 75);
+  --secondary: oklch(0.27 0.014 250);
+  --secondary-foreground: oklch(0.92 0.01 250);
+  --muted: oklch(0.25 0.012 250);
+  --muted-foreground: oklch(0.72 0.015 250);
+  --accent: oklch(0.29 0.016 250);
+  --accent-foreground: oklch(0.95 0.01 250);
+  --destructive: oklch(0.7 0.18 25);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.8 0.15 75);
+  --radius: 0.125rem;
+  --gain: oklch(0.8 0.17 150);
+  --loss: oklch(0.72 0.18 25);
+  --tier-bronze: oklch(0.68 0.11 55);
+  --tier-argent: oklch(0.8 0.01 250);
+  --tier-or: oklch(0.83 0.14 85);
+  --tier-platine: oklch(0.85 0.04 200);
+  --tier-diamant: oklch(0.78 0.12 235);
+}
+
+/* 3. Neutre fintech moderne : blanc, indigo, coins arrondis. */
+.variant-fintech {
+  --app-font-sans: var(--font-inter);
+  --app-font-heading: var(--font-inter);
+  --app-font-mono: var(--font-jetbrains);
+  --background: oklch(0.985 0.003 265);
+  --foreground: oklch(0.21 0.02 265);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.02 265);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.02 265);
+  --primary: oklch(0.5 0.2 275);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.95 0.012 275);
+  --secondary-foreground: oklch(0.32 0.1 275);
+  --muted: oklch(0.96 0.005 265);
+  --muted-foreground: oklch(0.48 0.02 265);
+  --accent: oklch(0.95 0.02 275);
+  --accent-foreground: oklch(0.32 0.1 275);
+  --destructive: oklch(0.55 0.21 22);
+  --border: oklch(0.91 0.008 265);
+  --input: oklch(0.89 0.01 265);
+  --ring: oklch(0.5 0.2 275);
+  --radius: 0.75rem;
+  --gain: oklch(0.5 0.14 158);
+  --loss: oklch(0.55 0.21 22);
+}
