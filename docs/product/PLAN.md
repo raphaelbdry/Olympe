@@ -592,7 +592,7 @@ Phase A (V0 à V12) : 4 à 6 semaines. Phase B (B1 à B10) : 5 à 7 semaines. B1
 
 | Sujet | Valeur par défaut si rien n'est précisé |
 |---|---|
-| Nom du produit | nom provisoire dans `src/lib/brand.ts` |
+| Nom du produit | **Olympe** (décidé le 14/12/2026), dans `src/lib/brand.ts` |
 | Charte visuelle | choisie en V1 parmi 3 variantes |
 | Comptes GitHub, Supabase (région UE), Vercel ; Docker installé | requis seulement pour la phase B ; la phase A fonctionne sans |
 | Liste des 40 valeurs et des thèmes de portefeuilles de démonstration | sélection par défaut de V6 et V7 |

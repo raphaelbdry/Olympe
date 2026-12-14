@@ -3,8 +3,8 @@
  * Change it here and it changes everywhere.
  */
 export const brand = {
-  name: "Corbeille",
-  tagline: "La communauté francophone des investisseurs particuliers",
-  /** Shown until the owner picks a final name. */
-  isProvisional: true,
+  name: "Olympe",
+  tagline: "Là où se rencontrent les esprits les plus brillants de la finance",
+  /** Chosen by the owner on 14/12/2026. */
+  isProvisional: false,
 } as const;

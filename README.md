@@ -1,4 +1,4 @@
-# Corbeille (nom provisoire)
+# Olympe
 
 Plateforme communautaire francophone pour investisseurs particuliers : forum, chat en direct, portefeuilles fictifs publics et classement ajusté du risque.
 

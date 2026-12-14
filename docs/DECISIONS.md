@@ -4,7 +4,7 @@ Une ligne par décision : date, étape, décision, raison. Les dépendances ajou
 
 | Date | Étape | Décision | Raison |
 |---|---|---|---|
-| 14/12/2026 | V0 | Nom provisoire « Corbeille » | La corbeille était l'enceinte de cotation du palais Brongniart ; court et francophone. Modifiable dans `src/lib/brand.ts`. |
+| 14/12/2026 | V0 | Nom provisoire « Corbeille », remplacé le jour même par « Olympe » (choix du propriétaire, voir PLAN-CHANGELOG) | Nom modifiable dans `src/lib/brand.ts`. |
 | 14/12/2026 | V0 | Next.js 16.5.1, React 19.3.1, Tailwind 4.3.3, TypeScript 5.9.3, pnpm 10.28.0, Node 22 | Dernières versions stables à l'exécution, épinglées sans `^`. |
 | 14/12/2026 | V0 | Dépendance `zod` | Validation de l'environnement (`src/lib/env.ts`) puis de toutes les entrées serveur. |
 | 14/12/2026 | V0 | Dépendance `vitest` | Tests unitaires (demandé par le plan). |
