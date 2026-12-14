@@ -384,7 +384,7 @@ export function Styleguide({ variant }: { variant: Variant }) {
               Nouveau fil
             </Button>
           </div>
-          <div className="grid gap-3 rounded-xl border border-border p-6" aria-busy="true" aria-label="Chargement">
+          <div className="grid gap-3 rounded-xl border border-border p-6" role="status" aria-busy="true" aria-label="Chargement">
             <Skeleton className="h-5 w-2/3" />
             <Skeleton className="h-4 w-full" />
             <Skeleton className="h-4 w-5/6" />
